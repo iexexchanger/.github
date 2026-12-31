@@ -6,24 +6,17 @@
 
 <h1 align="center">iEXExchanger</h1>
 
-<p align="center">
-  Software for cryptocurrency exchanges and payment services.
-</p>
+## Company
 
-<p align="center">
-  <a href="https://iexexchanger.com">Website</a> ·
-  <a href="https://docs.iexexchanger.com">Documentation</a> ·
-  <a href="https://t.me/iexexchanger">Telegram</a>
-</p>
+**iEXExchanger** is a software company specializing in cryptocurrency exchange and payment solutions.
 
-## About us
+Since **2017**, we have helped entrepreneurs and established companies launch, automate, and grow their exchange services. Our clients work with cryptocurrencies, fiat currencies, and electronic money.
 
-Since 2017, iEXExchanger has been developing software for businesses that work with cryptocurrencies, fiat currencies, and electronic money.
+Our software brings currency exchange, digital wallets, payment processing, and customer support together in one ecosystem. Businesses can run it on their own infrastructure and decide which steps to automate, from setting exchange rates to approving payouts.
 
-Our ecosystem combines currency exchange, digital wallets, payment processing, and customer support. Teams can launch an exchange with the currencies and payment methods their customers use, then connect local payment providers as they enter new markets.
+## Contact
 
-Businesses can run our software on their own infrastructure and choose how much to automate, from setting exchange rates to approving payouts.
-
----
-
-**Get in touch** · [admin@iexexchanger.com](mailto:admin@iexexchanger.com) · [Telegram](https://t.me/iexexchanger)
+- **Website** · [iexexchanger.com](https://iexexchanger.com)
+- **Documentation** · [docs.iexexchanger.com](https://docs.iexexchanger.com)
+- **Email** · [admin@iexexchanger.com](mailto:admin@iexexchanger.com)
+- **Telegram** · [@iexexchanger_news](https://t.me/iexexchanger_news)
