@@ -17,20 +17,9 @@
   <a href="https://t.me/iexexchanger">Telegram</a>
 </p>
 
-## What we build
+## About us
 
-We build tools for teams that run cryptocurrency exchanges. Our products help operators set rates, process orders, accept payments, and support customers across the web and Telegram.
-
-| Product | What you can do |
-| --- | --- |
-| **iEXExchanger** | Launch an exchange, manage reserves, and choose which orders to process manually or automatically. |
-| **iEXWallet** | Run a self-hosted crypto wallet, issue invoices, and track payments and payouts. |
-| **iEXChat** | Manage website and Telegram conversations in one inbox with automatic translation. |
-| **iEXUI** | Build consistent interfaces with the Angular components we use across our products. |
-
-### Exchange integrations
-
-**BestChange Rates** helps operators automate rate updates using BestChange data. The **Telegram Mini App** lets customers place exchange orders directly in Telegram.
+We develop an ecosystem of software for companies that run cryptocurrency exchanges and payment services. Our tools bring exchange operations, digital wallets, and customer support together so teams can manage the entire process, from a customer’s first request to the final payout.
 
 ## For developers
 
