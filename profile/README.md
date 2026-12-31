@@ -1,59 +1,45 @@
 <p align="center">
-  <img src="https://github.com/iexexchanger/.github/assets/163338500/88aef4ee-255e-4029-bba3-99ccd02b9d63?raw=true" width="200" alt="iEXExchanger">
+  <a href="https://iexexchanger.com">
+    <img src="https://github.com/iexexchanger/.github/assets/163338500/88aef4ee-255e-4029-bba3-99ccd02b9d63?raw=true" width="160" alt="iEXExchanger">
+  </a>
 </p>
 
-# iEXExchanger
+<h1 align="center">iEXExchanger</h1>
 
-**iEXExchanger** is a professional platform for launching, managing, and scaling cryptocurrency and digital asset exchange businesses.
+<p align="center">
+  Building software for crypto and fintech businesses since 2017.
+</p>
 
-Built for exchange operators, entrepreneurs, and financial service providers, the platform delivers everything required to run a modern exchange service — including a client website, personal account area, administration panel, exchange management tools, automation capabilities, analytics, security systems, and business growth tools.
+<p align="center">
+  <a href="https://iexexchanger.com">Website</a> ·
+  <a href="https://docs.iexexchanger.com">Documentation</a> ·
+  <a href="https://www.youtube.com/@iexexchanger/videos">Video guides</a> ·
+  <a href="https://t.me/iexexchanger">Telegram</a>
+</p>
 
-Whether you operate a manual exchange service or a fully automated platform, iEXExchanger provides a reliable foundation for building and growing your business.
+## What we build
 
-## Ecosystem
+We build tools for teams that run cryptocurrency exchanges. Our products help operators set rates, process orders, accept payments, and support customers across the web and Telegram.
 
-iEXExchanger is part of a growing ecosystem of products designed for the exchange industry:
+| Product | What you can do |
+| --- | --- |
+| **iEXExchanger** | Launch an exchange, manage reserves, and choose which orders to process manually or automatically. |
+| **iEXWallet** | Run a self-hosted crypto wallet, issue invoices, and track payments and payouts. |
+| **iEXChat** | Manage website and Telegram conversations in one inbox with automatic translation. |
+| **iEXUI** | Build consistent interfaces with the Angular components we use across our products. |
 
-- **iEXExchanger** — Exchange platform for cryptocurrency and digital asset businesses.
-- **Telegram Mini App** — Exchange services directly inside Telegram.
-- **BestChange Rates** — Automated rate management and BestChange integration tools.
-- **iEXWallet** — Self-hosted cryptocurrency wallet solution.
-- **iEXChat** — Customer support and live chat platform.
-- **iEXUI** — Modern UI framework powering the entire ecosystem.
+### Exchange integrations
 
-## Key Features
+**BestChange Rates** helps operators automate rate updates using BestChange data. The **Telegram Mini App** lets customers place exchange orders directly in Telegram.
 
-- Modern client website and user dashboard.
-- Powerful administration panel.
-- Flexible exchange direction management.
-- Rate and reserve management.
-- Manual, semi-automatic, and automatic exchange workflows.
-- Payment gateway and third-party service integrations.
-- Security, monitoring, and audit tools.
-- Built-in analytics and reporting.
-- Referral and loyalty system support.
-- Multi-language architecture.
-- Mobile-friendly user experience.
-- High-performance infrastructure designed for scalability.
+## For developers
 
-## Documentation
+The [iEXExchanger documentation](https://docs.iexexchanger.com) covers deployment, API and SDK integration, and custom module development. The guides are in Russian.
 
-Comprehensive documentation and video guides are available to help administrators, operators, and developers quickly deploy and configure the platform.
+- [Check server requirements](https://docs.iexexchanger.com/ustanovka-i-obnovlenie/sistemnye-trebovaniya)
+- [Install iEXExchanger](https://docs.iexexchanger.com/ustanovka-i-obnovlenie/ustanovka-produkta)
+- [Browse setup and development FAQs](https://docs.iexexchanger.com/nachalo-raboty/chastye-voprosy)
 
-- Documentation: https://docs.iexexchanger.com
-- YouTube: https://www.youtube.com/@iexexchanger/videos
+---
 
-## Company
-
-**iEXExchanger FZCO** is a software company focused on developing professional solutions for cryptocurrency exchange businesses.
-
-Since 2020, we have been helping entrepreneurs and companies launch, automate, and scale exchange services using modern technologies and reliable infrastructure.
-
-Our headquarters are located in the United Arab Emirates.
-
-## Contact
-
-- Website: https://iexexchanger.com
-- Documentation: https://docs.iexexchanger.com
-- Email: admin@iexexchanger.com
-- Telegram: https://t.me/iexexchanger
+**iEXExchanger FZCO** · United Arab Emirates · [admin@iexexchanger.com](mailto:admin@iexexchanger.com)
