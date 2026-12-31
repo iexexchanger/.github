@@ -18,9 +18,11 @@
 
 ## About us
 
-Since 2017, iEXExchanger has been building software that helps businesses launch and operate cryptocurrency exchanges and payment services. Our ecosystem brings together the tools teams use to manage exchange rates, process payments, operate digital wallets, and support customers.
+Since 2017, iEXExchanger has been developing software for businesses that work with cryptocurrencies, fiat currencies, and electronic money.
 
-Businesses can run our software on their own infrastructure, choose their payment providers, and decide where automation fits. For example, an exchange can update rates and confirm incoming payments automatically while leaving final payout approval to an operator.
+Our ecosystem combines currency exchange, digital wallets, payment processing, and customer support. Teams can launch an exchange with the currencies and payment methods their customers use, then connect local payment providers as they enter new markets.
+
+Businesses can run our software on their own infrastructure and choose how much to automate, from setting exchange rates to approving payouts.
 
 ---
 
