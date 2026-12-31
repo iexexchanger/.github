@@ -31,4 +31,4 @@ Our products connect the work of developers, operations teams, and customer supp
 
 ## Connect with us
 
-For business inquiries and partnerships, email [admin@iexexchanger.com](mailto:admin@iexexchanger.com). Follow [@iexexchanger_news](https://t.me/iexexchanger_news) on Telegram for product announcements and release notes.
+For support and general inquiries, email [support@iexexchanger.com](mailto:support@iexexchanger.com). Follow [@iexexchanger_news](https://t.me/iexexchanger_news) on Telegram for product announcements and release notes.
