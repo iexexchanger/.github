@@ -4,45 +4,28 @@
   </a>
 </p>
 
-# iEXExchanger
+## About iEXExchanger
 
-**iEXExchanger** is a self-hosted platform for launching and managing exchange services for cryptocurrencies, fiat currencies, and electronic money.
+Since **2017**, we’ve been building software for businesses that exchange cryptocurrencies, fiat currencies, and electronic money. Our ecosystem brings together a self-hosted exchange platform, digital wallets, payment processing, and customer support.
 
-Our flagship platform gives customers a website where they can compare rates, place orders, and track payments. Operators manage currencies, reserves, and orders from a single administration panel.
+With **iEXExchanger**, you run the exchange on your own servers. Customers can get a quote, place an order, and follow its progress on your website or in Telegram. Your team manages rates, reserves, payments, and payouts from one dashboard.
 
-Businesses can host the platform on their own infrastructure and choose how much of each exchange to automate. For example, an operator can let the platform confirm incoming payments automatically while retaining final approval over payouts.
+You choose which steps to automate. For example, you can update rates and confirm incoming payments automatically while keeping payouts subject to staff approval.
 
-## Ecosystem
+## Getting started
 
-Our ecosystem connects exchange operations with digital wallets, payment processing, and customer support. Customers can start an exchange on the web or in Telegram, follow its progress, and reach a support agent if they need help.
+Explore the [customer website and admin panel](https://docs.iexexchanger.com/nachalo-raboty/demo-dostup-k-adminke) in the demo. When you’re ready to set up your own exchange, the [documentation](https://docs.iexexchanger.com) guides you through the process.
 
-Teams can add payment providers, connect existing systems through the API, and extend the platform with custom plugins.
+- Check the [server requirements](https://docs.iexexchanger.com/ustanovka-i-obnovlenie/sistemnye-trebovaniya) and [install iEXExchanger](https://docs.iexexchanger.com/ustanovka-i-obnovlenie/ustanovka-produkta).
+- Learn how to [review an order](https://docs.iexexchanger.com/guide/zayavki/rabota-s-zayavkami), check payment details, and trace status changes.
+- Find out [how available reserves affect an exchange](https://docs.iexexchanger.com/knowledge-base/pomosh/diagnostic-method/reserve-unavailable).
 
-## Key Features
+## Building with iEXExchanger
 
-- **Customer portal** — Offer a multilingual, mobile-friendly website with personal accounts and order history.
-- **Rates and reserves** — Configure currency pairs, update rates from external sources, and monitor available funds.
-- **Order processing** — Choose manual, partially automated, or fully automated workflows.
-- **Payments and payouts** — Connect payment gateways, issue invoices, and track transfers.
-- **Access and oversight** — Manage staff permissions, monitor activity, and review audit logs.
-- **Reporting and growth** — Analyze exchange activity and manage referral and loyalty programs.
+Use the **Public API** to bring exchange services into your own application. Our [official SDKs](https://github.com/orgs/iexexchanger/repositories?q=exchanger-sdk-) let you request quotes, submit orders, and track their progress.
 
-## Documentation
-
-The [official documentation](https://docs.iexexchanger.com) covers installation, day-to-day administration, and development.
-
-- [Check server requirements](https://docs.iexexchanger.com/ustanovka-i-obnovlenie/sistemnye-trebovaniya)
-- [Install the platform](https://docs.iexexchanger.com/ustanovka-i-obnovlenie/ustanovka-produkta)
-- [Build a custom integration with the Plugin SDK](https://github.com/iexexchanger/exchanger-plugin-sdk)
-
-## Company
-
-**iEXExchanger** is a software company specializing in digital finance. We build exchange and payment software for entrepreneurs, exchange operators, and financial service providers.
-
-Since **2017**, we have helped entrepreneurs launch their first exchange and established operators expand into new markets by adding currencies, payment methods, and local payment partners.
+To extend the platform itself, start with the [Plugin SDK](https://github.com/iexexchanger/exchanger-plugin-sdk). The integration guides show how to connect a [rate source](https://github.com/iexexchanger/docs/blob/main/developers/razrabotka-plaginov/integrations/rates-example.md), add a [payment or payout provider](https://github.com/iexexchanger/docs/blob/main/developers/razrabotka-plaginov/integrations/payment-integrations.md), or set up a [notification channel](https://github.com/iexexchanger/docs/blob/main/developers/razrabotka-plaginov/integrations/notification-providers.md).
 
 ## Contact
 
-- **Website** · [iexexchanger.com](https://iexexchanger.com)
-- **Email** · [admin@iexexchanger.com](mailto:admin@iexexchanger.com)
-- **Telegram** · [@iexexchanger_news](https://t.me/iexexchanger_news)
+Visit [iexexchanger.com](https://iexexchanger.com) or email us at [admin@iexexchanger.com](mailto:admin@iexexchanger.com). For release announcements and product news, follow [@iexexchanger_news](https://t.me/iexexchanger_news) on Telegram.
